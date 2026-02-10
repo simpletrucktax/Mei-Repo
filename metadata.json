@@ -1,0 +1,5 @@
+{
+  "name": "LoanPro - Smart Loan Manager",
+  "description": "A comprehensive responsive loan management application to track multiple loans, EMIs, and part-payments with intelligent prepayment suggestions and visual dashboard analytics.",
+  "requestFramePermissions": []
+}
